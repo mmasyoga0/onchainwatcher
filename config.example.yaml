@@ -1,0 +1,22 @@
+# OnchainWatcher Configuration
+# Copy to config.yaml and customize
+
+# RPC endpoint for blockchain queries
+rpc_url: "https://eth.llamarpc.com"
+
+# Chain to analyze by default
+chain: "ethereum"
+
+# SQLite database path for token usage tracking
+db_path: "onchainwatcher.db"
+
+# AI model provider (xiaomi, openai, anthropic)
+model_provider: "xiaomi"
+model_name: "MiMo-VL-7B-RL"
+
+# API server settings
+api_host: "0.0.0.0"
+api_port: 8080
+
+# Whale detection threshold (% of total supply)
+whale_threshold: 1.0
